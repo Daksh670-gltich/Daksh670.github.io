@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Daksh Pratap Singh | 3D Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+scroll-behavior:smooth;
+font-family:Segoe UI,Arial,sans-serif;
+}
+
+body{
+background:#0a0f1c;
+color:white;
+overflow-x:hidden;
+}
+
+/* Navigation */
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:18px 8%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(10,15,28,.85);
+backdrop-filter:blur(12px);
+z-index:1000;
+border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+.logo{
+font-size:28px;
+font-weight:bold;
+color:#4fc3ff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:30px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:600;
+transition:.3s;
+}
+
+nav a:hover{
+color:#4fc3ff;
+}
+
+/* Hero */
+
+.hero{
+min-height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:120px 8% 60px;
+gap:60px;
+flex-wrap:wrap;
+}
+
+.left{
+flex:1;
+min-width:320px;
+}
+
+.left h1{
+font-size:60px;
+margin-bottom:15px;
+}
+
+.left h2{
+font-size:28px;
+color:#4fc3ff;
+margin-bottom:20px;
+}
+
+.left p{
+font-size:18px;
+line-height:1.8;
+color:#d4d4d4;
+max-width:650px;
+margin-bottom:30px;
+}
+
+button{
+padding:15px 35px;
+border:none;
+border-radius:40px;
+background:#4fc3ff;
+color:white;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+transition:.3s;
+}
+
+button:hover{
+transform:translateY(-4px);
+box-shadow:0 0 25px #4fc3ff;
+}
+
+.right{
+flex:1;
+min-width:320px;
+display:flex;
+justify-content:center;
+}
+
+.aboutCard{
+
+width:420px;
+background:rgba(255,255,255,.06);
+border:1px solid rgba(255,255,255,.08);
+backdrop-filter:blur(15px);
+border-radius:20px;
+padding:35px;
+box-shadow:0 0 35px rgba(0,0,0,.4);
+
+}
+
+.aboutCard h3{
+
+font-size:30px;
+margin-bottom:20px;
+color:#4fc3ff;
+
+}
+
+.info{
+
+margin:14px 0;
+font-size:18px;
+
+}
+
+.info span{
+
+font-weight:bold;
+color:#4fc3ff;
+
+}
+
+/* Gallery */
+
+.gallery{
+
+padding:90px 8%;
+
+}
+
+.gallery h2{
+
+text-align:center;
+font-size:42px;
+margin-bottom:15px;
+
+}
+
+.gallery p{
+
+text-align:center;
+color:#bbb;
+margin-bottom:45px;
+
+}
+
+.grid{
+
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+
+}
+
+.box{
+
+height:220px;
+border:2px dashed rgba(255,255,255,.2);
+border-radius:18px;
+display:flex;
+justify-content:center;
+align-items:center;
+font-size:24px;
+color:#777;
+transition:.3s;
+background:rgba(255,255,255,.03);
+
+}
+
+.box:hover{
+
+border-color:#4fc3ff;
+color:#4fc3ff;
+transform:translateY(-6px);
+
+}
+
+/* Footer */
+
+footer{
+
+padding:30px;
+text-align:center;
+color:#888;
+border-top:1px solid rgba(255,255,255,.08);
+
+}
+
+@media(max-width:900px){
+
+.left h1{
+
+font-size:42px;
+
+}
+
+.hero{
+
+padding-top:130px;
+
+}
+
+.aboutCard{
+
+width:100%;
+
+}
+
+nav{
+
+flex-direction:column;
+gap:15px;
+
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<nav>
+
+<div class="logo">Daksh 3D</div>
+
+<ul>
+
+<li><a href="#">Home</a></li>
+<li><a href="#gallery">Gallery</a></li>
+
+</ul>
+
+</nav>
+
+<section class="hero">
+
+<div class="left">
+
+<h1>Hi, I'm Daksh Pratap Singh</h1>
+
+<h2>3D Artist & Blender Creator</h2>
+
+<p>
+
+I create detailed and optimized 3D assets for games, animations, and digital projects.
+My focus is on hard-surface modeling, sci-fi props, low-poly assets, and clean, game-ready models.
+I'm always exploring new ideas and pushing my skills to create visually appealing work.
+
+</p>
+
+<button onclick="document.getElementById('gallery').scrollIntoView({behavior:'smooth'})">
+
+View Gallery
+
+</button>
+
+</div>
+
+<div class="right">
+
+<div class="aboutCard">
+
+<h3>About Me</h3>
+
+<div class="info"><span>Name:</span> Daksh Pratap Singh</div>
+
+<div class="info"><span>Age:</span> 26</div>
+
+<div class="info"><span>Experience:</span> 1+ Years</div>
+
+<div class="info"><span>Software:</span> Blender 4.x</div>
+
+<div class="info"><span>Specialization:</span> Hard Surface Modeling, Game Props, Low & Medium Poly Models</div>
+
+</div>
+
+</div>
+
+</section>
+
+<section class="gallery" id="gallery">
+
+<h2>Project Gallery</h2>
+
+<p>
+
+My latest 3D creations will appear here.
+
+</p>
+
+<div class="grid">
+
+<div class="grid">
+
+<div class="box" style="padding:0;overflow:hidden;background:#161b22;border:none;height:340px;">
+<img src="images/fire_extinguisher.png" style="width:100%;height:250px;object-fit:cover;">
+<div style="padding:15px;text-align:center;">
+<h3>Fire Extinguisher</h3>
+<p>211,362 Triangles</p>
+</div>
+</div>
+
+<div class="box" style="padding:0;overflow:hidden;background:#161b22;border:none;height:340px;">
+<img src="images/person.png" style="width:100%;height:250px;object-fit:cover;">
+<div style="padding:15px;text-align:center;">
+<h3>Person</h3>
+<p>24,736 Triangles</p>
+</div>
+</div>
+
+<div class="box" style="padding:0;overflow:hidden;background:#161b22;border:none;height:340px;">
+
+    <img src="images/chair.png"
+         alt="Chair"
+         style="width:100%;height:250px;object-fit:contain;background:#ffffff;">
+
+    <div style="padding:15px;text-align:center;">
+
+        <h3>Chair</h3>
+
+        <p>18,000 Triangles</p>
+
+    </div>
+
+</div>
+
+<div class="box" style="padding:0;overflow:hidden;background:#161b22;border:none;height:340px;">
+    
+    <img src="Images/gun.png"
+         alt="AK-47 Model"
+         style="width:100%;height:250px;object-fit:cover;">
+
+    <div style="padding:15px;text-align:center;">
+        <h3>AK-47</h3>
+        <p>Game-ready Hard Surface Model</p>
+    </div>
+
+</div>
+
+<div class="box" style="padding:0;overflow:hidden;background:#161b22;border:none;height:340px;">
+    
+    <img src="Images/robot_hand.png"
+         alt="Robot Hand Model"
+         style="width:100%;height:250px;object-fit:cover;">
+
+    <div style="padding:15px;text-align:center;">
+        <h3>Robot Hand</h3>
+        <p>Hard-surface mechanical concept model</p>
+    </div>
+
+</div>
+
+<div class="box" style="padding:0;overflow:hidden;background:#161b22;border:none;height:340px;">
+
+    <img src="images/drone123.png"
+         alt="Drone Model"
+         style="width:100%;height:250px;object-fit:cover;">
+
+    <div style="padding:15px;text-align:center;">
+        <h3>Drone</h3>
+        <p>High-detail Sci-fi Drone Model</p>
+    </div>
+
+</div>
+
+</section>
+
+<footer>
+
+© 2026 Daksh Pratap Singh • 3D Portfolio
+
+</footer>
+
+</body>
+</html>
